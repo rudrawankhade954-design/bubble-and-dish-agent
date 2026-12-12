@@ -1,0 +1,68 @@
+[
+  {
+    "source": "https://bubbleanddish.in/",
+    "type": "official_website",
+    "notes": "Homepage reviewed: studio description, services, hours, address and contact details.",
+    "fetched": "2026-12-12"
+  },
+  {
+    "source": "https://bubbleanddish.in/grooming",
+    "type": "official_website",
+    "notes": "Grooming page reviewed: dog and cat services, packages, memberships, size guide and pricing policy.",
+    "fetched": "2026-12-12"
+  },
+  {
+    "source": "https://bubbleanddish.in/daycare-boarding",
+    "type": "official_website",
+    "notes": "Daycare & Stays page reviewed: Club B&D daycare, The Bubble Suite, membership options, The Mezzanine, Pawflix and trial rules.",
+    "fetched": "2026-12-12"
+  },
+  {
+    "source": "https://bubbleanddish.in/our-story",
+    "type": "official_website",
+    "notes": "Our Story page reviewed: founders, origins and care promises.",
+    "fetched": "2026-12-12"
+  },
+  {
+    "source": "https://bubbleanddish.in/contact",
+    "type": "official_website",
+    "notes": "Contact & Book page reviewed: address, hours, phone, WhatsApp, email and Instagram.",
+    "fetched": "2026-12-12"
+  },
+  {
+    "source": "https://bubbleanddish.in/grooming#packages",
+    "type": "official_website",
+    "notes": "Signature packages reviewed: Clean & Neat, The Bubble Spa and The Full Works, with no published fixed prices.",
+    "fetched": "2026-12-12"
+  },
+  {
+    "source": "https://bubbleanddish.in/grooming#dog-services",
+    "type": "official_website",
+    "notes": "Dog grooming service list reviewed: bath and blow dry, spa bath, de shedding, medicated bath, trim, full groom, puppy and senior grooms.",
+    "fetched": "2026-12-12"
+  },
+  {
+    "source": "https://bubbleanddish.in/grooming#cat-services",
+    "type": "official_website",
+    "notes": "Cat grooming service list reviewed: cat bath and blow dry, cat full groom and cat de matting.",
+    "fetched": "2026-12-12"
+  },
+  {
+    "source": "https://bubbleanddish.in/daycare-boarding#club-bd",
+    "type": "official_website",
+    "notes": "Club B&D daycare reviewed: timings, pre registration, trial session, groups, updates and memberships.",
+    "fetched": "2026-12-12"
+  },
+  {
+    "source": "https://bubbleanddish.in/daycare-boarding#bubble-suite",
+    "type": "official_website",
+    "notes": "The Bubble Suite reviewed: overnight boarding limit, notice periods, vaccination rules and stay options.",
+    "fetched": "2026-12-12"
+  },
+  {
+    "source": "https://bubbleanddish.in/daycare-boarding#mezzanine",
+    "type": "official_website",
+    "notes": "The Mezzanine reviewed: private 400 sq ft hire, capacity, inclusions and 72 hours' notice.",
+    "fetched": "2026-12-12"
+  }
+]
